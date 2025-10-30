@@ -55,7 +55,6 @@ dmypy.json
 # (uploaded files or generated static)
 uploads/
 staticfiles/
-media/
 # Uvicorn logs or runtime cache
 *.pid
 

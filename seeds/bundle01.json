@@ -1,0 +1,9 @@
+[
+  {"id": "SOL-01", "spark": "Small care changes big systems.", "act": "Help one person today—no credit needed.", "trace": "Write one sentence about how it felt.", "tags": ["kindness"]},
+  {"id": "SOL-02", "spark": "Earth answers touch.", "act": "Plant one native seed or clean one square meter.", "trace": "Take a photo of the renewed spot.", "tags": ["regeneration"]},
+  {"id": "SOL-03", "spark": "Knowledge shared multiplies.", "act": "Teach or explain something freely.", "trace": "Post a short note of what was learned.", "tags": ["learning"]},
+  {"id": "SOL-04", "spark": "Beauty heals perception.", "act": "Create one thing that uplifts—art, music, code.", "trace": "Share the creation or its story.", "tags": ["creation"]},
+  {"id": "SOL-05", "spark": "Listening is light.", "act": "Reach out to someone you’ve ignored and listen.", "trace": "Record one insight you gained.", "tags": ["connection"]},
+  {"id": "SOL-06", "spark": "Awareness turns enough into abundance.", "act": "Name three things you’re thankful for aloud.", "trace": "Log them in your LightEvent or journal.", "tags": ["gratitude"]},
+  {"id": "SOL-07", "spark": "Imagine the world already whole.", "act": "Spend two minutes picturing it clearly.", "trace": "Describe one detail that felt most real.", "tags": ["vision"]}
+]

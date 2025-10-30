@@ -1,0 +1,85 @@
+# --------------------------------
+# Python
+# --------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pyc
+*.egg-info/
+*.egg
+.eggs/
+build/
+develop-eggs/
+dist/
+wheels/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+env.bak/
+.envrc
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+
+# Mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Logs
+*.log
+*.out
+*.err
+
+# Databases
+*.sqlite3
+*.db
+
+# FastAPI specific
+# (uploaded files or generated static)
+uploads/
+staticfiles/
+media/
+# Uvicorn logs or runtime cache
+*.pid
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Docker
+docker-compose.override.yml
+.docker/
+Dockerfile.dev
+Dockerfile.test
+.dockerignore
+
+# OS / Misc
+.DS_Store
+Thumbs.db
